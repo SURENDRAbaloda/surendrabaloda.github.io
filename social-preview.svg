@@ -1,0 +1,137 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="630"
+     viewBox="0 0 1200 630">
+
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#2563eb" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#0c1729" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="core">
+      <stop stop-color="#e3f2ff"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0c1729"/>
+
+  <!-- SB Logo -->
+
+  <rect x="56" y="50" width="74" height="74"
+        rx="14" fill="#2563eb"/>
+
+  <text x="93" y="99"
+        font-family="Arial, sans-serif"
+        font-size="38" font-weight="800"
+        text-anchor="middle" fill="#ffffff">SB.</text>
+
+  <!-- Category -->
+
+  <text x="56" y="216"
+        font-family="Arial, sans-serif"
+        font-size="16" font-weight="bold"
+        letter-spacing="2"
+        fill="#79baff">
+    SCIENCE · ENGINEERING · TECHNOLOGY · THOUGHTS
+  </text>
+
+  <!-- Name -->
+
+  <text x="52" y="310"
+        font-family="Arial, sans-serif"
+        font-size="72" font-weight="bold"
+        letter-spacing="-3"
+        fill="#f5f8fc">
+    Surendra Baloda
+  </text>
+
+  <!-- Subtitle -->
+
+  <text x="56" y="364"
+        font-family="Arial, sans-serif"
+        font-size="30"
+        fill="#b6c6dd">
+    Engineer. Writer. Curious Mind.
+  </text>
+
+  <!-- Welcome Message -->
+
+  <g font-family="Arial, sans-serif"
+     font-size="24" fill="#a5b7ce">
+
+    <text x="56" y="434">
+      Between the known and the unknown
+    </text>
+
+    <text x="56" y="468">
+      lies curiosity.
+    </text>
+
+  </g>
+
+  <!-- Orbital Geometry -->
+
+  <circle cx="928" cy="312" r="266"
+          fill="url(#glow)"/>
+
+  <g fill="none" stroke="#79baff"
+     stroke-width="1.6" opacity=".5">
+
+    <ellipse cx="928" cy="312" rx="206" ry="76"/>
+
+    <ellipse cx="928" cy="312" rx="206" ry="76"
+             transform="rotate(30 928 312)"/>
+
+    <ellipse cx="928" cy="312" rx="206" ry="76"
+             transform="rotate(60 928 312)"/>
+
+    <ellipse cx="928" cy="312" rx="206" ry="76"
+             transform="rotate(90 928 312)"/>
+
+    <ellipse cx="928" cy="312" rx="206" ry="76"
+             transform="rotate(120 928 312)"/>
+
+    <ellipse cx="928" cy="312" rx="206" ry="76"
+             transform="rotate(150 928 312)"/>
+
+  </g>
+
+  <g fill="none" stroke="#426991"
+     stroke-dasharray="3 9" opacity=".6">
+
+    <circle cx="928" cy="312" r="150"/>
+    <circle cx="928" cy="312" r="232"/>
+
+  </g>
+
+  <g fill="#a5d5ff">
+
+    <circle cx="722" cy="312" r="4"/>
+    <circle cx="1134" cy="312" r="5"/>
+    <circle cx="928" cy="106" r="4"/>
+    <circle cx="928" cy="518" r="4"/>
+    <circle cx="1074" cy="166" r="4"/>
+    <circle cx="782" cy="458" r="5"/>
+
+  </g>
+
+  <circle cx="928" cy="312" r="38"
+          fill="url(#core)"/>
+
+  <circle cx="928" cy="312" r="10"
+          fill="#e3f2ff"/>
+
+  <!-- Footer -->
+
+  <path d="M56 536H1144"
+        stroke="#26374f" stroke-width="2"/>
+
+  <text x="56" y="582"
+        font-family="Arial, sans-serif"
+        font-size="20" fill="#91a4be">
+    surendrabaloda.github.io
+  </text>
+
+</svg>
