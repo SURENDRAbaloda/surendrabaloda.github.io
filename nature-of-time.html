@@ -1,1 +1,445 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<!-- Remove this tag when publishing the final article -->
+<meta name="robots" content="noindex">
+
+<meta name="theme-color" content="#0C1729">
+
+<title>The Fascinating Nature of Time | Surendra Baloda</title>
+
+<style>
+
+:root {
+    color-scheme: dark;
+    --bg: #0c1729;
+    --panel: #15243a;
+    --line: #26374f;
+    --text: #f5f8fc;
+    --muted: #a5b7ce;
+    --blue: #79baff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.8 system-ui, -apple-system,
+          BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.wrap {
+    width: 90%;
+    max-width: 1800px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 85px;
+    border-bottom: 1px solid var(--line);
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+    font-size: 14px;
+}
+
+nav a {
+    color: #dbe5f1;
+}
+
+/* ARTICLE READING AREA */
+
+.reading-area {
+    width: 90%;
+    max-width: 880px;
+    margin: auto;
+    padding: 45px 0 70px;
+}
+
+.back {
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.category {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(34px, 5vw, 58px);
+    line-height: 1.15;
+    letter-spacing: -.035em;
+    margin: 15px 0;
+}
+
+.subtitle {
+    font-size: 21px;
+    color: var(--muted);
+}
+
+/* AUTHOR INFORMATION */
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 28px 0;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #203a58;
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.metadata {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* COVER IMAGE */
+
+.cover {
+    width: 100%;
+    aspect-ratio: 16/7;
+    display: grid;
+    place-items: center;
+    background: var(--panel);
+    border: 1px dashed var(--line);
+    border-radius: 9px;
+    color: var(--muted);
+    margin: 35px 0;
+}
+
+/* ARTICLE CONTENT */
+
+.article-content {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #cdd9e8;
+    text-align: left;
+}
+
+.article-content h2 {
+    color: var(--text);
+    font-size: 27px;
+    line-height: 1.4;
+    margin-top: 42px;
+    margin-bottom: 16px;
+}
+
+.article-content h3 {
+    color: var(--text);
+    font-size: 21px;
+    margin-top: 30px;
+}
+
+.article-content p {
+    margin: 0 0 22px;
+}
+
+.placeholder {
+    color: var(--muted);
+    font-style: italic;
+}
+
+.article-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+blockquote {
+    border-left: 3px solid var(--blue);
+    padding: 10px 24px;
+    margin: 28px 0;
+    font-style: italic;
+    color: var(--muted);
+}
+
+pre {
+    background: var(--panel);
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 40px 0;
+}
+
+.references {
+    font-size: 15px;
+    color: var(--muted);
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid var(--line);
+    text-align: center;
+    padding: 32px 0;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 18px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .wrap,
+    .reading-area {
+        width: calc(100% - 36px);
+    }
+
+    .nav {
+        min-height: 70px;
+    }
+
+    nav {
+        gap: 18px;
+        font-size: 13px;
+    }
+
+    .reading-area {
+        padding-top: 28px;
+    }
+
+    .back {
+        margin-bottom: 25px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .article-content {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .article-content h2 {
+        font-size: 23px;
+    }
+
+    .cover {
+        aspect-ratio: 16/9;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="wrap nav">
+
+    <a class="logo" href="../">SB.</a>
+
+    <nav aria-label="Main navigation">
+        <a href="../#articles">Blogs</a>
+        <a href="../#about">About</a>
+        <a href="../#contact">Contact</a>
+    </nav>
+
+</header>
+
+<main class="reading-area">
+
+    <a class="back" href="../#articles">
+        ← Back to articles
+    </a>
+
+    <!-- EDIT ARTICLE CATEGORY -->
+
+    <div class="category">Science</div>
+
+    <!-- EDIT ARTICLE TITLE -->
+
+    <h1>The Fascinating Nature of Time</h1>
+
+    <!-- EDIT ARTICLE SUBTITLE -->
+
+    <p class="subtitle">
+        Article subtitle goes here.
+    </p>
+
+    <!-- AUTHOR INFORMATION -->
+
+    <div class="author">
+
+        <div class="avatar">SB</div>
+
+        <div>
+            <strong>Surendra Baloda</strong>
+
+            <!-- ADD PUBLICATION DATE AND READING TIME -->
+
+            <div class="metadata">
+                Unpublished draft
+            </div>
+        </div>
+
+    </div>
+
+    <!-- OPTIONAL COVER IMAGE -->
+
+    <div class="cover">
+        Article cover image
+    </div>
+
+    <!-- ==================================
+         START WRITING YOUR ARTICLE HERE
+    =================================== -->
+
+    <article class="article-content">
+
+        <h2>Introduction</h2>
+
+        <p class="placeholder">
+            Write your introduction here.
+        </p>
+
+        <h2>Main Discussion</h2>
+
+        <p class="placeholder">
+            Develop your ideas, explanations,
+            observations and arguments here.
+        </p>
+
+        <h2>Further Exploration</h2>
+
+        <p class="placeholder">
+            Add additional insights, examples,
+            illustrations or perspectives here.
+        </p>
+
+        <h2>Conclusion</h2>
+
+        <p class="placeholder">
+            Share your concluding thoughts here.
+        </p>
+
+        <hr>
+
+        <section class="references">
+
+            <h2>References &amp; Further Reading</h2>
+
+            <p class="placeholder">
+                Add relevant sources and references here.
+            </p>
+
+        </section>
+
+    </article>
+
+    <!-- ==================================
+         END OF ARTICLE CONTENT
+    =================================== -->
+
+    <hr>
+
+    <a href="../#articles">
+        ← Back to articles
+    </a>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="wrap footer">
+
+    <div class="social">
+
+        <a href="https://www.linkedin.com/in/surendra-baloda-b11379426/">
+            LinkedIn
+        </a>
+
+        <a href="https://github.com/SURENDRAbaloda">
+            GitHub
+        </a>
+
+    </div>
+
+    <p>Understanding the world, one idea at a time.</p>
+
+    <p>© 2026 Surendra Baloda. All rights reserved.</p>
+
+</footer>
+
+</body>
+</html>
+
