@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1729">
+
+<title>Existence through a unbiased lens | Surendra Baloda</title>
+
+<meta name="description" content="A philosophical reflection on existence, judgement, the observer and the observed.">
+
+<meta name="author" content="Surendra Baloda">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+<style>
+
+/* ==============================
+   GLOBAL THEME
+============================== */
+
+:root {
+    color-scheme: dark;
+    --bg: #0c1729;
+    --panel: #15243a;
+    --line: #26374f;
+    --text: #f5f8fc;
+    --muted: #a5b7ce;
+    --blue: #79baff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system,
+                 BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.8;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--blue);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 5px;
+}
+
+.wrap {
+    width: 90%;
+    max-width: 1800px;
+    margin: auto;
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 85px;
+    border-bottom: 1px solid var(--line);
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: var(--blue);
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+    font-size: 14px;
+    color: #dbe5f1;
+}
+
+/* ==============================
+   ARTICLE LAYOUT
+============================== */
+
+.article-container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 0 80px;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 13px;
+    margin-bottom: 38px;
+}
+
+.category {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 54px);
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -.04em;
+    margin: 15px 0 22px;
+}
+
+.article-meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+.article-header {
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 35px;
+}
+
+.article-content {
+    font-size: 18px;
+    line-height: 1.95;
+    color: #dbe5f1;
+    overflow-wrap: break-word;
+}
+
+.article-content p {
+    margin: 0 0 26px;
+    text-align: left;
+}
+
+/* ==============================
+   ARTICLE END
+============================== */
+
+.article-end {
+    border-top: 1px solid var(--line);
+    margin-top: 45px;
+    padding-top: 25px;
+}
+
+.article-end a {
+    color: var(--blue);
+    font-size: 14px;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    border-top: 1px solid var(--line);
+    text-align: center;
+    padding: 32px 0 40px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.motto {
+    font-size: 15px;
+    font-style: italic;
+    color: #c0cee1;
+    margin: 0 0 16px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 16px;
+    color: var(--blue);
+    font-size: 13px;
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 600px) {
+
+    .wrap,
+    .article-container {
+        width: calc(100% - 36px);
+    }
+
+    .nav {
+        min-height: 70px;
+    }
+
+    nav {
+        gap: 18px;
+        font-size: 13px;
+    }
+
+    .article-container {
+        padding: 32px 0 55px;
+    }
+
+    .back-link {
+        margin-bottom: 28px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .article-content {
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .article-content p {
+        margin-bottom: 23px;
+        text-align: left;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ==============================
+     NAVIGATION
+============================== -->
+
+<header class="wrap nav">
+
+    <a class="logo" href="/"
+       aria-label="Surendra Baloda home">
+        SB.
+    </a>
+
+    <nav aria-label="Main navigation">
+
+        <a href="/#articles">Blogs</a>
+
+        <a href="/#about">About</a>
+
+        <a href="/#contact">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- ==============================
+     ARTICLE
+============================== -->
+
+<main class="article-container">
+
+    <a class="back-link" href="/#articles">
+        ← Back to articles
+    </a>
+
+    <article>
+
+        <header class="article-header">
+
+            <div class="category">
+                Thoughts
+            </div>
+
+            <h1>Existence through a unbiased lens</h1>
+
+            <div class="article-meta">
+                Surendra Baloda · 2 min read
+            </div>
+
+        </header>
+
+        <!-- ORIGINAL ARTICLE CONTENT -->
+
+        <div class="article-content">
+
+            <p>To drop the judgement, to see everything/everyone equally, to reach a point where only existence exist without a notion of bad/good/wrong/right/hurt/love.</p>
+
+            <p>Then to rise above it and see how they are interdependent, how actions/words/thoughts dream rise, how they all are conditioned.</p>
+
+            <p>Now when nothing is judged, and no desire to continue or sieze the actions yet simply observing them questions the observer who you are.</p>
+
+            <p>Then the observer notes, i was never the one actually what i believe, I'm not thought, not dream, not a desire, not a word but just I exist.</p>
+
+            <p>Still this "I exists" Makes us ask one last question. That is, if I'm nothing then who's still this "I" that exists, does this 'I" exists when there is a "YOU", does a observers only &amp; only exists when there is a object for observance.<br>
+            What is beyond when when only existence exits without even the notion of a observer and the observed.</p>
+
+        </div>
+
+        <!-- ARTICLE END -->
+
+        <div class="article-end">
+
+            <a href="/#articles">
+                ← Explore more articles
+            </a>
+
+        </div>
+
+    </article>
+
+</main>
+
+<!-- ==============================
+     FOOTER
+============================== -->
+
+<footer class="wrap footer">
+
+    <p class="motto">
+        Understanding the world, one idea at a time.
+    </p>
+
+    <div class="social">
+
+        <a href="https://www.linkedin.com/in/surendra-baloda-b11379426/">
+            LinkedIn
+        </a>
+
+        <a href="https://github.com/SURENDRAbaloda">
+            GitHub
+        </a>
+
+    </div>
+
+    <div>
+        © 2026 Surendra Baloda. All rights reserved.
+    </div>
+
+</footer>
+
+</body>
+
+</html>
